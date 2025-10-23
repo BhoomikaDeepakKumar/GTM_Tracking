@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "688177798117",
+    "project_id": "gtm-ecom-demo",
+    "storage_bucket": "gtm-ecom-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688177798117:android:a9d7df553c990679e5ed0c",
+        "android_client_info": {
+          "package_name": "com.example.gtmdemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDEQU6_JpYHlhXz8x49hfsk2wrFRle1rg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,76 @@
+{
+    "exportFormatVersion": 2,
+    "exportTime": "2025-10-22 14:19:28",
+    "containerVersion": {
+        "path": "accounts/6320097504/containers/233069008/versions/1",
+        "accountId": "6320097504",
+        "containerId": "233069008",
+        "containerVersionId": "1",
+        "name": "Empty Container",
+        "container": {
+            "path": "accounts/6320097504/containers/233069008",
+            "accountId": "6320097504",
+            "containerId": "233069008",
+            "name": "GTM eCommerce Demo Android App",
+            "publicId": "GTM-M38B474Z",
+            "usageContext": [
+                "ANDROID_SDK_5"
+            ],
+            "fingerprint": "1761122678921",
+            "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/6320097504/containers/233069008/workspaces?apiLink=container",
+            "features": {
+                "supportUserPermissions": true,
+                "supportEnvironments": true,
+                "supportWorkspaces": true,
+                "supportGtagConfigs": false,
+                "supportBuiltInVariables": true,
+                "supportClients": false,
+                "supportFolders": true,
+                "supportTags": true,
+                "supportTemplates": true,
+                "supportTriggers": true,
+                "supportVariables": true,
+                "supportVersions": true,
+                "supportZones": true,
+                "supportTransformations": false
+            },
+            "tagIds": [
+                "GTM-M38B474Z"
+            ]
+        },
+        "builtInVariable": [
+            {
+                "accountId": "6320097504",
+                "containerId": "233069008",
+                "type": "APP_ID",
+                "name": "App ID"
+            },
+            {
+                "accountId": "6320097504",
+                "containerId": "233069008",
+                "type": "APP_NAME",
+                "name": "App Name"
+            },
+            {
+                "accountId": "6320097504",
+                "containerId": "233069008",
+                "type": "APP_VERSION_CODE",
+                "name": "App Version Code"
+            },
+            {
+                "accountId": "6320097504",
+                "containerId": "233069008",
+                "type": "APP_VERSION_NAME",
+                "name": "App Version Name"
+            },
+            {
+                "accountId": "6320097504",
+                "containerId": "233069008",
+                "type": "EVENT_NAME",
+                "name": "Event Name"
+            }
+        ],
+        "fingerprint": "1761122678923",
+        "tagManagerUrl": "https://tagmanager.google.com/#/versions/accounts/6320097504/containers/233069008/versions/1?apiLink=version"
+    }
+}
